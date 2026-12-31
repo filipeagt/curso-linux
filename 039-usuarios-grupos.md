@@ -1,4 +1,4 @@
-# Gerenciamento de usuários egrupos 04
+# Gerenciamento de usuários e grupos 05
 ## Alterar senhas
 
 ### Comando passwd
